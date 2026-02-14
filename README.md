@@ -216,7 +216,7 @@ This repository is released under:
 **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**  
 [https://creativecommons.org/licenses/by-nc/4.0/](https://creativecommons.org/licenses/by-nc/4.0/)
 
-**Copyright (c) 2025 The General Hospital Corporation**  
+**Copyright (c) 2026 The General Hospital Corporation**  
 All rights reserved.
 
 **Attribution** — You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
