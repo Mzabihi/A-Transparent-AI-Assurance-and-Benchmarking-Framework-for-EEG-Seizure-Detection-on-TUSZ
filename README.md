@@ -205,7 +205,8 @@ python infer.py --mode infer \
 
 If you use this code (in whole or in part), please cite:
 
-**"A Transparent AI Assurance and Benchmarking Framework for EEG Seizure Detection on TUSZ Seeded with a Reproducible Gradient-Boosting Ensemble"**
+Zabihi, M., Gilmore, E.J., Ding, K. et al. A transparent AI assurance and benchmarking framework for EEG seizure detection on TUSZ seeded with a reproducible gradient-boosting ensemble. Sci Rep 16, 11283 (2026). https://doi.org/10.1038/s41598-026-41358-w
+
 
 ---
 
