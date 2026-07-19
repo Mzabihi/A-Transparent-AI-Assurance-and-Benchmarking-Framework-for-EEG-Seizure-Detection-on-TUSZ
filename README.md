@@ -86,11 +86,19 @@ Unzip `models.zip` so it produces a model directory (default expected by `infer.
 ```bash
 unzip models.zip -d .
 ```
+This creates the models/ directory containing the trained CatBoost model files.
+
+Before running inference, copy the following four files from the repository root into models/:
+
+feature_cols_base.txt
+feature_cols_full.txt
+event_params.json
+best_threshold.txt
 
 After unzipping, you should have something like:
 
 ```text
-models_cv/
+models/
   cb_base_r1_fold01.cbm
   ...
   cb_full_r2_fold10.cbm
@@ -102,7 +110,6 @@ models_cv/
 ```
 
 If your folder name differs, you can point inference to it via `--models_dir`.
-These files are provided in the main repo (you can copy-paste to the models folder): feature_cols_base.txt, feature_cols_full.txt, event_params.json, best_threshold.txt
 ---
 
 ## Step 1 — Preprocess EDF + CSV → Windowed NPZ
@@ -166,7 +173,7 @@ Run inference using the trained ensemble:
 ```bash
 python infer.py --mode infer \
   --infer_path features/features.parquet \
-  --models_dir models_cv \
+  --models_dir models \
   --splits 10 \
   --results_dir infer_results
 ```
