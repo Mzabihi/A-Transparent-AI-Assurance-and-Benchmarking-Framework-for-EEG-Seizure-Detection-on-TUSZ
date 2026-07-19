@@ -102,7 +102,7 @@ models_cv/
 ```
 
 If your folder name differs, you can point inference to it via `--models_dir`.
-
+These files are provided in the main repo (you can copy-paste to the models folder): feature_cols_base.txt, feature_cols_full.txt, event_params.json, best_threshold.txt
 ---
 
 ## Step 1 — Preprocess EDF + CSV → Windowed NPZ
