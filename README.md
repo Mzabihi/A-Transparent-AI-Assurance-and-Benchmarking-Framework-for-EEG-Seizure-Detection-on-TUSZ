@@ -105,8 +105,8 @@ models/
   cb_sens_r1_fold10.cbm
   feature_cols_base.txt
   feature_cols_full.txt
-  event_params.json          # optional
-  best_threshold.txt         # optional
+  event_params.json          
+  best_threshold.txt         
 ```
 
 If your folder name differs, you can point inference to it via `--models_dir`.
