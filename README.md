@@ -8,7 +8,9 @@ This repository contains the inference-time pipeline used in the publication:
 
 This repository provides pretrained models and code for offline inference only. It does not include model training, hyperparameter optimization, cross-validation, threshold selection, or full reproduction of the performance analyses reported in the accompanying paper.
 
-The inference pipeline outputs window-level seizure probabilities and post-processed predicted seizure intervals using the frozen model ensemble, probability threshold, and event post-processing parameters reported in the paper. Ground-truth seizure annotations are not required for inference.
+The inference pipeline outputs window-level seizure probabilities and post-processed predicted seizure intervals using the frozen model ensemble, probability threshold, and event post-processing parameters reported in the paper.
+
+Once a feature table has been generated, `infer.py` does not require ground-truth labels. The included raw-EDF preprocessing script currently expects a companion annotation CSV. These labels are used only for window labeling and optional evaluation outputs; they are not inputs to the pretrained classifier.
 
 Any evaluation metrics generated when labels are available are provided only as optional convenience outputs and should not be interpreted as an exact reproduction of the paper’s event-level analysis, which used the original expert-annotated seizure onset and offset intervals.
 
@@ -27,7 +29,7 @@ A trained model bundle is provided as `models.zip` and must be unzipped prior to
 * `preprocess_TUHEEGSeizure.py`
 * `fxpipeline.py`
 * `infer.py`
-* `models.zip` *(provided separately; unzip before running inference)*
+* `models.zip` *(included; unzip before running inference)*
 
 ### Recommended Directory Layout
 
