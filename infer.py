@@ -83,7 +83,7 @@ SMOOTH_SEC             = 30.0
 DILATE_SEC             = 20.0
 MERGE_GAP_SEC          = 40.0
 MIN_EVENT_OVERLAP_SEC  = 10.0
-MIN_PRED_EVENT_SEC     = 20.0
+MIN_PRED_EVENT_SEC     = 10.0
 SAVE_EVENT_TABLES      = True
 # ========================== I/O + LOGGING ====================================
 @contextmanager
