@@ -32,7 +32,7 @@ A trained model bundle is provided as `models.zip` and must be unzipped prior to
 ├── data_raw/              # your EDF + CSV pairs
 ├── npz_windows/           # output of preprocess step
 ├── features/              # output of feature extraction step
-├── models_cv/             # created by unzipping models.zip
+├── models/             # created by unzipping models.zip
 └── infer_results/         # output of inference step
 ```
 
@@ -81,7 +81,7 @@ pip install numpy pandas scipy mne pywavelets scikit-learn joblib catboost tqdm
 
 ## Step 0 — Unzip Trained Models
 
-Unzip `models.zip` so it produces a model directory (default expected by `infer.py` is `models_cv/`).
+Unzip `models.zip` so it produces a model directory (default expected by `infer.py` is `models/`).
 
 ```bash
 unzip models.zip -d .
