@@ -4,6 +4,14 @@ This repository contains the inference-time pipeline used in the publication:
 
 **"A Transparent AI Assurance and Benchmarking Framework for EEG Seizure Detection on TUSZ Seeded with a Reproducible Gradient-Boosting Ensemble"**
 
+## Scope of this release
+
+This repository provides pretrained models and code for offline inference only. It does not include model training, hyperparameter optimization, cross-validation, threshold selection, or full reproduction of the performance analyses reported in the accompanying paper.
+
+The inference pipeline outputs window-level seizure probabilities and post-processed predicted seizure intervals using the frozen model ensemble, probability threshold, and event post-processing parameters reported in the paper. Ground-truth seizure annotations are not required for inference.
+
+Any evaluation metrics generated when labels are available are provided only as optional convenience outputs and should not be interpreted as an exact reproduction of the paper’s event-level analysis, which used the original expert-annotated seizure onset and offset intervals.
+
 ## Run Order (Required)
 
 1. `preprocess_TUHEEGSeizure.py` — preprocess EDF + annotation CSV into windowed `.npz`
