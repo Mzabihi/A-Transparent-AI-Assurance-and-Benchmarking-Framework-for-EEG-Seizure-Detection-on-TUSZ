@@ -14,6 +14,10 @@ Once a feature table has been generated, `infer.py` does not require ground-trut
 
 Any evaluation metrics generated when labels are available are provided only as optional convenience outputs and should not be interpreted as an exact reproduction of the paper’s event-level analysis, which used the original expert-annotated seizure onset and offset intervals.
 
+## Intended use
+
+This repository is provided for research use only. The software and pretrained models are not medical devices and are not intended for clinical diagnosis, real-time patient monitoring, or autonomous clinical decision-making.
+
 ## Run Order (Required)
 
 1. `preprocess_TUHEEGSeizure.py` — preprocess EDF + annotation CSV into windowed `.npz`
