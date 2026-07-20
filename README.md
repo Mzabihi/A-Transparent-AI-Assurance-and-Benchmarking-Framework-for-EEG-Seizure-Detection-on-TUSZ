@@ -74,7 +74,7 @@ The annotation CSV must contain columns equivalent to:
 
 ## Environment Setup
 
-Python 3.9+ recommended.
+Python 3.10+ recommended.
 
 ### Install Dependencies
 
