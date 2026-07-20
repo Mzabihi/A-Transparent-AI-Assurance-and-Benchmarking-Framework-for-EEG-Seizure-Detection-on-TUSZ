@@ -225,6 +225,12 @@ If you use this code (in whole or in part), please cite:
 Zabihi, M., Gilmore, E.J., Ding, K. et al. A transparent AI assurance and benchmarking framework for EEG seizure detection on TUSZ seeded with a reproducible gradient-boosting ensemble. Sci Rep 16, 11283 (2026). https://doi.org/10.1038/s41598-026-41358-w
 
 
+## Release and maintenance status
+
+This repository is provided as a frozen inference release accompanying the associated publication. It is not actively maintained.
+
+Issues, pull requests, feature requests, and technical support are not accepted. No future updates, bug fixes, compatibility updates, or maintenance are guaranteed. The software and pretrained models are provided as-is under the terms of the repository license.
+
 ---
 
 ## License
