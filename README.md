@@ -203,7 +203,7 @@ python infer.py --mode infer \
   * CatBoost FULL (`cb_full_*`)
   * CatBoost FULL (high-sensitivity) (`cb_sens_*`)
 * Adds temporal context features internally: `add_temporal_context_features(k=7)`
-* Uses `best_threshold.txt` if present; otherwise defaults to `0.5`
+* Uses `best_threshold.txt` if present; otherwise defaults to `0.44`
 * Applies event post-processing (smoothing/dilation/merging/min durations), using `event_params.json` if present
 
 ---
