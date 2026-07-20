@@ -76,13 +76,13 @@ META_COLS           = ["file_id", "win_idx", "start_sec", "end_sec"]
 N_SPLITS            = 10          # fixed: 10-fold CV
 N_REPEATS           = 2           # fixed: 2 repeated CV runs
 RANDOM_STATE        = 42
-MODELS_DIR          = "models_cv"
+MODELS_DIR          = "models"
 
 # Event post-processing config
-SMOOTH_SEC             = 60.0
-DILATE_SEC             = 10.0
-MERGE_GAP_SEC          = 5.0
-MIN_EVENT_OVERLAP_SEC  = 15.0
+SMOOTH_SEC             = 30.0
+DILATE_SEC             = 20.0
+MERGE_GAP_SEC          = 40.0
+MIN_EVENT_OVERLAP_SEC  = 10.0
 MIN_PRED_EVENT_SEC     = 20.0
 SAVE_EVENT_TABLES      = True
 # ========================== I/O + LOGGING ====================================
@@ -984,7 +984,7 @@ def run_inference_pipeline(df_inf: pd.DataFrame,
     # -------------------------------------------------------------------------
     # Threshold handling + metrics / events
     # -------------------------------------------------------------------------
-    thr = 0.5
+    thr = 0.44
     best_thr_path = os.path.join(models_dir, "best_threshold.txt")
     if os.path.exists(best_thr_path):
         try:
