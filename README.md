@@ -69,7 +69,7 @@ Python 3.9+ recommended.
 ### Install Dependencies
 
 ```bash
-pip install numpy pandas scipy mne pywavelets scikit-learn joblib catboost tqdm
+pip install numpy pandas scipy mne pywavelets scikit-learn joblib catboost tqdm pyarrow
 ```
 
 **Notes:**
