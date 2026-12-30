@@ -241,8 +241,7 @@ Issues, pull requests, feature requests, and technical support are not accepted.
 
 This repository is released under:
 
-**Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**  
-[https://creativecommons.org/licenses/by-nc/4.0/](https://creativecommons.org/licenses/by-nc/4.0/)
+the MGB Open Access License 1.0 (MGBOA 1.0).
 
 **Copyright (c) 2026 The General Hospital Corporation**  
 All rights reserved.
