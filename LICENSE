@@ -1,407 +1,123 @@
-Attribution-NonCommercial 4.0 International
-
-=======================================================================
-
-Creative Commons Corporation ("Creative Commons") is not a law firm and
-does not provide legal services or legal advice. Distribution of
-Creative Commons public licenses does not create a lawyer-client or
-other relationship. Creative Commons makes its licenses and related
-information available on an "as-is" basis. Creative Commons gives no
-warranties regarding its licenses, any material licensed under their
-terms and conditions, or any related information. Creative Commons
-disclaims all liability for damages resulting from their use to the
-fullest extent possible.
-
-Using Creative Commons Public Licenses
-
-Creative Commons public licenses provide a standard set of terms and
-conditions that creators and other rights holders may use to share
-original works of authorship and other material subject to copyright
-and certain other rights specified in the public license below. The
-following considerations are for informational purposes only, are not
-exhaustive, and do not form part of our licenses.
-
-     Considerations for licensors: Our public licenses are
-     intended for use by those authorized to give the public
-     permission to use material in ways otherwise restricted by
-     copyright and certain other rights. Our licenses are
-     irrevocable. Licensors should read and understand the terms
-     and conditions of the license they choose before applying it.
-     Licensors should also secure all rights necessary before
-     applying our licenses so that the public can reuse the
-     material as expected. Licensors should clearly mark any
-     material not subject to the license. This includes other CC-
-     licensed material, or material used under an exception or
-     limitation to copyright. More considerations for licensors:
-    wiki.creativecommons.org/Considerations_for_licensors
-
-     Considerations for the public: By using one of our public
-     licenses, a licensor grants the public permission to use the
-     licensed material under specified terms and conditions. If
-     the licensor's permission is not necessary for any reason--for
-     example, because of any applicable exception or limitation to
-     copyright--then that use is not regulated by the license. Our
-     licenses grant only permissions under copyright and certain
-     other rights that a licensor has authority to grant. Use of
-     the licensed material may still be restricted for other
-     reasons, including because others have copyright or other
-     rights in the material. A licensor may make special requests,
-     such as asking that all changes be marked or described.
-     Although not required by our licenses, you are encouraged to
-     respect those requests where reasonable. More considerations
-     for the public:
-    wiki.creativecommons.org/Considerations_for_licensees
-
-=======================================================================
-
-Creative Commons Attribution-NonCommercial 4.0 International Public
-License
-
-By exercising the Licensed Rights (defined below), You accept and agree
-to be bound by the terms and conditions of this Creative Commons
-Attribution-NonCommercial 4.0 International Public License ("Public
-License"). To the extent this Public License may be interpreted as a
-contract, You are granted the Licensed Rights in consideration of Your
-acceptance of these terms and conditions, and the Licensor grants You
-such rights in consideration of benefits the Licensor receives from
-making the Licensed Material available under these terms and
-conditions.
-
-
-Section 1 -- Definitions.
-
-  a. Adapted Material means material subject to Copyright and Similar
-     Rights that is derived from or based upon the Licensed Material
-     and in which the Licensed Material is translated, altered,
-     arranged, transformed, or otherwise modified in a manner requiring
-     permission under the Copyright and Similar Rights held by the
-     Licensor. For purposes of this Public License, where the Licensed
-     Material is a musical work, performance, or sound recording,
-     Adapted Material is always produced where the Licensed Material is
-     synched in timed relation with a moving image.
-
-  b. Adapter's License means the license You apply to Your Copyright
-     and Similar Rights in Your contributions to Adapted Material in
-     accordance with the terms and conditions of this Public License.
-
-  c. Copyright and Similar Rights means copyright and/or similar rights
-     closely related to copyright including, without limitation,
-     performance, broadcast, sound recording, and Sui Generis Database
-     Rights, without regard to how the rights are labeled or
-     categorized. For purposes of this Public License, the rights
-     specified in Section 2(b)(1)-(2) are not Copyright and Similar
-     Rights.
-  d. Effective Technological Measures means those measures that, in the
-     absence of proper authority, may not be circumvented under laws
-     fulfilling obligations under Article 11 of the WIPO Copyright
-     Treaty adopted on December 20, 1996, and/or similar international
-     agreements.
-
-  e. Exceptions and Limitations means fair use, fair dealing, and/or
-     any other exception or limitation to Copyright and Similar Rights
-     that applies to Your use of the Licensed Material.
-
-  f. Licensed Material means the artistic or literary work, database,
-     or other material to which the Licensor applied this Public
-     License.
-
-  g. Licensed Rights means the rights granted to You subject to the
-     terms and conditions of this Public License, which are limited to
-     all Copyright and Similar Rights that apply to Your use of the
-     Licensed Material and that the Licensor has authority to license.
-
-  h. Licensor means the individual(s) or entity(ies) granting rights
-     under this Public License.
-
-  i. NonCommercial means not primarily intended for or directed towards
-     commercial advantage or monetary compensation. For purposes of
-     this Public License, the exchange of the Licensed Material for
-     other material subject to Copyright and Similar Rights by digital
-     file-sharing or similar means is NonCommercial provided there is
-     no payment of monetary compensation in connection with the
-     exchange.
-
-  j. Share means to provide material to the public by any means or
-     process that requires permission under the Licensed Rights, such
-     as reproduction, public display, public performance, distribution,
-     dissemination, communication, or importation, and to make material
-     available to the public including in ways that members of the
-     public may access the material from a place and at a time
-     individually chosen by them.
-
-  k. Sui Generis Database Rights means rights other than copyright
-     resulting from Directive 96/9/EC of the European Parliament and of
-     the Council of 11 March 1996 on the legal protection of databases,
-     as amended and/or succeeded, as well as other essentially
-     equivalent rights anywhere in the world.
-
-  l. You means the individual or entity exercising the Licensed Rights
-     under this Public License. Your has a corresponding meaning.
-
-
-Section 2 -- Scope.
-
-  a. License grant.
-
-       1. Subject to the terms and conditions of this Public License,
-          the Licensor hereby grants You a worldwide, royalty-free,
-          non-sublicensable, non-exclusive, irrevocable license to
-          exercise the Licensed Rights in the Licensed Material to:
-
-            a. reproduce and Share the Licensed Material, in whole or
-               in part, for NonCommercial purposes only; and
-
-            b. produce, reproduce, and Share Adapted Material for
-               NonCommercial purposes only.
-
-       2. Exceptions and Limitations. For the avoidance of doubt, where
-          Exceptions and Limitations apply to Your use, this Public
-          License does not apply, and You do not need to comply with
-          its terms and conditions.
-
-       3. Term. The term of this Public License is specified in Section
-          6(a).
-
-       4. Media and formats; technical modifications allowed. The
-          Licensor authorizes You to exercise the Licensed Rights in
-          all media and formats whether now known or hereafter created,
-          and to make technical modifications necessary to do so. The
-          Licensor waives and/or agrees not to assert any right or
-          authority to forbid You from making technical modifications
-          necessary to exercise the Licensed Rights, including
-          technical modifications necessary to circumvent Effective
-          Technological Measures. For purposes of this Public License,
-          simply making modifications authorized by this Section 2(a)
-          (4) never produces Adapted Material.
-
-       5. Downstream recipients.
-
-            a. Offer from the Licensor -- Licensed Material. Every
-               recipient of the Licensed Material automatically
-               receives an offer from the Licensor to exercise the
-               Licensed Rights under the terms and conditions of this
-               Public License.
-
-            b. No downstream restrictions. You may not offer or impose
-               any additional or different terms or conditions on, or
-               apply any Effective Technological Measures to, the
-               Licensed Material if doing so restricts exercise of the
-               Licensed Rights by any recipient of the Licensed
-               Material.
-
-       6. No endorsement. Nothing in this Public License constitutes or
-          may be construed as permission to assert or imply that You
-          are, or that Your use of the Licensed Material is, connected
-          with, or sponsored, endorsed, or granted official status by,
-          the Licensor or others designated to receive attribution as
-          provided in Section 3(a)(1)(A)(i).
-
-  b. Other rights.
+# MGB OPEN ACCESS LICENSE 1.0
 
-       1. Moral rights, such as the right of integrity, are not
-          licensed under this Public License, nor are publicity,
-          privacy, and/or other similar personality rights; however, to
-          the extent possible, the Licensor waives and/or agrees not to
-          assert any such rights held by the Licensor to the limited
-          extent necessary to allow You to exercise the Licensed
-          Rights, but not otherwise.
-
-       2. Patent and trademark rights are not licensed under this
-          Public License.
-
-       3. To the extent possible, the Licensor waives any right to
-          collect royalties from You for the exercise of the Licensed
-          Rights, whether directly or through a collecting society
-          under any voluntary or waivable statutory or compulsory
-          licensing scheme. In all other cases the Licensor expressly
-          reserves any right to collect such royalties, including when
-          the Licensed Material is used other than for NonCommercial
-          purposes.
-
-
-Section 3 -- License Conditions.
-
-Your exercise of the Licensed Rights is expressly made subject to the
-following conditions.
-
-  a. Attribution.
-
-       1. If You Share the Licensed Material (including in modified
-          form), You must:
-
-            a. retain the following if it is supplied by the Licensor
-               with the Licensed Material:
-
-                 i. identification of the creator(s) of the Licensed
-                    Material and any others designated to receive
-                    attribution, in any reasonable manner requested by
-                    the Licensor (including by pseudonym if
-                    designated);
-
-                ii. a copyright notice;
-
-               iii. a notice that refers to this Public License;
-
-                iv. a notice that refers to the disclaimer of
-                    warranties;
-
-                 v. a URI or hyperlink to the Licensed Material to the
-                    extent reasonably practicable;
-
-            b. indicate if You modified the Licensed Material and
-               retain an indication of any previous modifications; and
-
-            c. indicate the Licensed Material is licensed under this
-               Public License, and include the text of, or the URI or
-               hyperlink to, this Public License.
+These license terms are an agreement between You and Mass General Brigham Incorporated, a nonprofit corporation created and operating under the laws of the state of Massachusetts (or one of its affiliates) (the “Licensor”).
 
-       2. You may satisfy the conditions in Section 3(a)(1) in any
-          reasonable manner based on the medium, means, and context in
-          which You Share the Licensed Material. For example, it may be
-          reasonable to satisfy the conditions by providing a URI or
-          hyperlink to a resource that includes the required
-          information.
+1. Definitions.
+“Agreement” shall mean this Open Access License comprising this document.
 
-       3. If requested by the Licensor, You must remove any of the
-          information required by Section 3(a)(1)(A) to the extent
-          reasonably practicable.
+“Clinical Use” shall mean any use of a Model, a Derivative Model, or any Output in the diagnosis, cure, mitigation, treatment, or prevention of disease or other condition in any individual, or otherwise to inform or direct the care of any patient, including surgical planning, intraoperative guidance, and postoperative care.
 
-       4. If You Share Adapted Material You produce, the Adapter's
-          License You apply must not prevent recipients of the Adapted
-          Material from complying with this Public License.
+“Commercial Purpose” shall mean any Use or distribution (i) for which any fee, charge, subscription, or other consideration is received, including fees described as cost recovery, support, or access charges; (ii) to provide a product or service to any person for consideration; (iii) incorporating any Data or Materials, Model, or Derivative Model into a commercial product or service; or (iv) any Use of a Model or Derivative Model by or on behalf of a for-profit entity. Funding from a government agency or non-profit organization to support research, and payments to a research site under a clinical trial agreement for conducting research under Section 7(g)(i), are not consideration for purposes of this definition, and such research is not a Use on behalf of a for-profit entity solely because a for-profit entity sponsors it. Billing for clinical care is a Commercial Purpose. Licensor's own rights are governed by Sections 3 and 4(a) and are not limited by this definition.
 
+“Data” shall mean the data, graphs, Models (hereinafter defined), and/or text, if any, whether in text or non-code form, that may accompany any code or are made available to You as part of the Materials.
 
-Section 4 -- Sui Generis Database Rights.
+“Derivative Model” shall mean any model, weights, or parameters (i) created by modifying, fine-tuning, adapting (including by low-rank, adapter, or prompt-tuning methods), quantizing, pruning, merging, or otherwise altering a Model; or (ii) trained or optimized, in whole or in material part, on Outputs of a Model for the purpose of replicating or approximating the functionality of that Model.
 
-Where the Licensed Rights include Sui Generis Database Rights that
-apply to Your use of the Licensed Material:
-
-  a. for the avoidance of doubt, Section 2(a)(1) grants You the right
-     to extract, reuse, reproduce, and Share all or a substantial
-     portion of the contents of the database for NonCommercial purposes
-     only;
+“Hosted Service” shall mean making a Model or Derivative Model available for remote access or use by any person other than You, including through a web application, application programming interface, or software-as-a-service offering, whether or not a copy of the Model is transferred.
 
-  b. if You include all or a substantial portion of the database
-     contents in a database in which You have Sui Generis Database
-     Rights, then the database in which You have Sui Generis Database
-     Rights (but not its individual contents) is Adapted Material; and
+“Legal Entity” shall mean the union of the acting entity and all other entities that control, are controlled by, or are under common control with that entity. For the purposes of this definition, “control” means (i) the power, direct or indirect, to cause the direction or management of such entity, whether by contract or otherwise, or (ii) ownership of fifty percent (50%) or more of the outstanding voting shares of such entity, or (iii) beneficial ownership of such entity.
 
-  c. You must comply with the conditions in Section 3(a) if You Share
-     all or a substantial portion of the contents of the database.
+“Materials” shall mean the work of authorship and literary works, whether in source or object form, text or non-code form, made available under this Agreement, which may be indicated by a copyright notice included in or attached.
 
-For the avoidance of doubt, this Section 4 supplements and does not
-replace Your obligations under this Public License where the Licensed
-Rights include other Copyright and Similar Rights.
-
-
-Section 5 -- Disclaimer of Warranties and Limitation of Liability.
-
-  a. UNLESS OTHERWISE SEPARATELY UNDERTAKEN BY THE LICENSOR, TO THE
-     EXTENT POSSIBLE, THE LICENSOR OFFERS THE LICENSED MATERIAL AS-IS
-     AND AS-AVAILABLE, AND MAKES NO REPRESENTATIONS OR WARRANTIES OF
-     ANY KIND CONCERNING THE LICENSED MATERIAL, WHETHER EXPRESS,
-     IMPLIED, STATUTORY, OR OTHER. THIS INCLUDES, WITHOUT LIMITATION,
-     WARRANTIES OF TITLE, MERCHANTABILITY, FITNESS FOR A PARTICULAR
-     PURPOSE, NON-INFRINGEMENT, ABSENCE OF LATENT OR OTHER DEFECTS,
-     ACCURACY, OR THE PRESENCE OR ABSENCE OF ERRORS, WHETHER OR NOT
-     KNOWN OR DISCOVERABLE. WHERE DISCLAIMERS OF WARRANTIES ARE NOT
-     ALLOWED IN FULL OR IN PART, THIS DISCLAIMER MAY NOT APPLY TO YOU.
-
-  b. TO THE EXTENT POSSIBLE, IN NO EVENT WILL THE LICENSOR BE LIABLE
-     TO YOU ON ANY LEGAL THEORY (INCLUDING, WITHOUT LIMITATION,
-     NEGLIGENCE) OR OTHERWISE FOR ANY DIRECT, SPECIAL, INDIRECT,
-     INCIDENTAL, CONSEQUENTIAL, PUNITIVE, EXEMPLARY, OR OTHER LOSSES,
-     COSTS, EXPENSES, OR DAMAGES ARISING OUT OF THIS PUBLIC LICENSE OR
-     USE OF THE LICENSED MATERIAL, EVEN IF THE LICENSOR HAS BEEN
-     ADVISED OF THE POSSIBILITY OF SUCH LOSSES, COSTS, EXPENSES, OR
-     DAMAGES. WHERE A LIMITATION OF LIABILITY IS NOT ALLOWED IN FULL OR
-     IN PART, THIS LIMITATION MAY NOT APPLY TO YOU.
-
-  c. The disclaimer of warranties and limitation of liability provided
-     above shall be interpreted in a manner that, to the extent
-     possible, most closely approximates an absolute disclaimer and
-     waiver of all liability.
-
-
-Section 6 -- Term and Termination.
-
-  a. This Public License applies for the term of the Copyright and
-     Similar Rights licensed here. However, if You fail to comply with
-     this Public License, then Your rights under this Public License
-     terminate automatically.
-
-  b. Where Your right to use the Licensed Material has terminated under
-     Section 6(a), it reinstates:
-
-       1. automatically as of the date the violation is cured, provided
-          it is cured within 30 days of Your discovery of the
-          violation; or
-
-       2. upon express reinstatement by the Licensor.
-
-     For the avoidance of doubt, this Section 6(b) does not affect any
-     right the Licensor may have to seek remedies for Your violations
-     of this Public License.
-
-  c. For the avoidance of doubt, the Licensor may also offer the
-     Licensed Material under separate terms or conditions or stop
-     distributing the Licensed Material at any time; however, doing so
-     will not terminate this Public License.
-
-  d. Sections 1, 5, 6, 7, and 8 survive termination of this Public
-     License.
-
-
-Section 7 -- Other Terms and Conditions.
-
-  a. The Licensor shall not be bound by any additional or different
-     terms or conditions communicated by You unless expressly agreed.
-
-  b. Any arrangements, understandings, or agreements regarding the
-     Licensed Material not stated herein are separate from and
-     independent of the terms and conditions of this Public License.
-
-
-Section 8 -- Interpretation.
-
-  a. For the avoidance of doubt, this Public License does not, and
-     shall not be interpreted to, reduce, limit, restrict, or impose
-     conditions on any use of the Licensed Material that could lawfully
-     be made without permission under this Public License.
-
-  b. To the extent possible, if any provision of this Public License is
-     deemed unenforceable, it shall be automatically reformed to the
-     minimum extent necessary to make it enforceable. If the provision
-     cannot be reformed, it shall be severed from this Public License
-     without affecting the enforceability of the remaining terms and
-     conditions.
-
-  c. No term or condition of this Public License will be waived and no
-     failure to comply consented to unless expressly agreed to by the
-     Licensor.
-
-  d. Nothing in this Public License constitutes or may be interpreted
-     as a limitation upon, or waiver of, any privileges and immunities
-     that apply to the Licensor or You, including from the legal
-     processes of any jurisdiction or authority.
-
-=======================================================================
-
-Creative Commons is not a party to its public
-licenses. Notwithstanding, Creative Commons may elect to apply one of
-its public licenses to material it publishes and in those instances
-will be considered the “Licensor.” The text of the Creative Commons
-public licenses is dedicated to the public domain under the CC0 Public
-Domain Dedication. Except for the limited purpose of indicating that
-material is shared under a Creative Commons public license or as
-otherwise permitted by the Creative Commons policies published at
-creativecommons.org/policies, Creative Commons does not authorize the
-use of the trademark "Creative Commons" or any other trademark or logo
-of Creative Commons without its prior written consent including,
-without limitation, in connection with any unauthorized modifications
-to any of its public licenses or any other arrangements,
-understandings, or agreements concerning use of licensed material. For
-the avoidance of doubt, this paragraph does not form part of the
-public licenses.
-
-Creative Commons may be contacted at creativecommons.org.
+“Model(s)” shall mean those portions of the Data and Materials that may be embodied in an artificial intelligence or machine learning model, including without limitation a collective work of authorship spanning model architecture, code in source or object form, parameters, data descriptions, data, model weights, and all related artifacts. Models include training, validation, or evaluation data only to the extent Licensor expressly includes that data in the Data or Materials. Data used to train a Model that is not so included is not part of the Data or Materials, is not licensed under this Agreement, and is not embodied in the Model for purposes of this Agreement, even if information derived from it is reflected in the Model’s parameters. Data included in the Data or Materials that is subject to Upstream Data Terms remains subject to those terms. 
+
+“Outputs” shall mean results generated by running a Model, including segmentations, labels, measurements, predictions, and images, but excluding the Model itself and any Derivative Model.
+
+“Permitted Purposes” shall mean (i) non-commercial, non-revenue generating, academic, and research purposes, including internal research and education by non-profit, academic, and government institutions; and (ii) internal research and development by any person, including employees of for-profit entities, limited to reading, citing, and analyzing Data and Materials other than Models, provided that such person does not distribute the Data or Materials or any modifications of them, or incorporate them into any product or service. Permitted Purposes exclude any Commercial Purpose.
+
+“Upstream Data Terms” shall mean the data use agreements, access terms, and license terms governing any third-party dataset used to train a Model, as identified in the NOTICE file or model card accompanying the Model.
+
+“Use” and “Using” shall mean and include anything You do with the Data or Materials, including anything You do with the Data or Materials that requires any license, transfer or assignment from You.
+
+“You” (or “Your”) shall mean an individual or Legal Entity exercising permissions granted by this Agreement.
+
+2. Scope of Agreement.
+This Agreement applies to the literary works, Data, and Materials available under this specific Agreement. If You comply with this Agreement, You have the rights and obligations of this Agreement. By installing, downloading, accessing, Using, or distributing any of the Data or Materials, You accept this Agreement and agree that its obligations are binding and enforceable as a matter of contract, regardless of whether each component of the Data or Materials is subject to copyright, patent, or any other intellectual property protection.  If You are accessing, Using, or receiving the Data or Materials on behalf of Your company or Legal Entity, then You represent and warrant to Licensor that You have the authority to enter into this Agreement on behalf of such Legal Entity.
+
+3. License: Use and Distribution Rights (with modifications).
+Subject to the terms of this Agreement, Licensor licenses You to Use and distribute the Data and Materials solely for Permitted Purposes. You may modify any Data and Materials, and You may distribute the unmodified and modified Data and Materials but only for Permitted Purposes. A dataset created by modifying, annotating, selecting from, or combining any Data is a modification of the Data for all purposes of this Agreement, including Sections 3 and 4. Notwithstanding the foregoing, Licensor's own rights to use, distribute, sublicense, and relicense Data, Materials, and any Contributions incorporated therein are governed by Section 4(a) and are not limited by this Section 3. If You distribute or attempt to distribute for any Commercial Purpose then doing so immediately revokes Your rights under this Agreement and renders You liable (personally, if You act on Your own behalf, and otherwise through the Legal Entity for which You act) to Licensor for preliminary and permanent injunctive relief (without Licensor posting any bond), damages, Licensor's attorney fees, and any other remedies or relief provided by a court of competent jurisdiction.
+
+Each distribution of the Data or Materials, a Model, or a Derivative Model, including a distribution of weights or parameters alone, must retain any persistent identifier or permanent link that Licensor provides for that purpose (such as a DOI or other persistent URL), and must include the attribution notices in any NOTICE file in plain text or another machine-readable form that standard text-search and repository-indexing tools can index, in a NOTICE file, README, model card, or repository metadata distributed with it. Each distribution must be accompanied by this Agreement. Any additional terms under which You distribute the Data or Materials, a Model, or a Derivative Model must not conflict with this Agreement, must expressly disclaim all warranties and exclude all liability on behalf of Licensor to the extent permitted by applicable law, and must include the notices required by Sections 6(d) and 7(g).
+
+4. Pre-requisite Sharing Back Obligation.
+If You share or distribute any Data or Materials with any modifications, including sharing or distributing anything other than an exact copy of all of the Data and Materials You receive (other than the removal of Data solely to comply with the obligations described in Section 6(d)), then as a pre-requisite to such sharing or distribution You must deliver a copy of Your modifications to Licensor and Licensor's GitHub.com or other designated sharing location as specified in the Data or Materials. You may make such delivery by depositing Your modifications at that location or by providing Licensor a persistent link from which Licensor can retrieve them without charge; provided, however that in no event may Your modifications remove any notices, names, marks or authorship attribution in or on the literary work, Data or Materials.
+
+(a)	License to Licensor. Any modifications delivered to Licensor under this Section 4 (each, a “Contribution”) are hereby licensed to Licensor, effective upon delivery, under a perpetual, worldwide, non-exclusive, royalty-free, irrevocable license, with the right to sublicense through multiple tiers of sublicensees, to use, reproduce, modify, publicly display, publicly perform, and distribute the Contribution, in whole or in part, and to incorporate the Contribution into the Data or Materials and distribute and license the combined work on any terms Licensor sees fit, including terms that differ from this Agreement. Nothing in this Section 4(a) grants Licensor any rights in Your Contribution beyond those necessary for Licensor to operate, maintain, and distribute the Data and Materials and derivative works thereof.
+
+(b)	License to Other Recipients. Any Contribution delivered to Licensor under this Section 4 is also licensed, effective upon delivery, to any other recipient accessing such Contribution from the designated sharing location, but solely under the same non-commercial, non-revenue-generating, academic-use terms and conditions as this Agreement, and such recipients receive no right to sublicense.
+
+(c)	No Effect on Contributor's Own Rights. Nothing in this Section 4 limits Your own right to use, modify, or distribute Your Contribution independently of Licensor, subject to the other terms of this Agreement.
+
+(d)	Contributor Representations. By delivering a Contribution under this Section 4, You represent that: (i) You have the legal right and authority to grant the licenses set forth in Sections 4(a) and 4(b); (ii) to the best of Your knowledge, the Contribution does not include any patient data or personal data unless properly de-identified in accordance with applicable law, including HIPAA where applicable; (iii) You have preserved all applicable attributions, copyright notices, and third-party license terms within the Contribution; and (iv) if the Contribution includes a Derivative Model trained on patient data, You have assessed it for memorization and re-identification risk as Your institution’s policies require.
+
+(e)	Licensor’s Discretion. Licensor may decline to accept, or may remove at any time, any Contribution, including any Contribution that Licensor considers to present a risk to patient privacy.
+
+5. Limitations.
+Unless applicable law gives You more rights despite this Agreement, You may not:
+
+
+(a) work around any technical limitations in the Materials or any accompanying instructions that only allow You to Use it in certain ways;
+
+(b) except as permitted in Section 7(b), reverse engineer, decompile or disassemble the Materials;
+
+(c) remove, minimize, block or modify any notices Licensor supplies in the Materials or on any output from the Materials;
+
+(d) Use the Materials in any way that is against the law or to create or propagate viruses, malware, or misinformation;
+
+(e) alter or remove any patent, trademark, authorship, copyright, or other notices in the Materials;
+
+(f) transfer this Agreement, or any of Your obligations or rights under this Agreement, to any third party; or
+
+(g) attempt to extract, reconstruct, or infer from any Model or Output any data used to train the Model, or to re-identify any individual whose data was used to train it, except as part of security or privacy research conducted for Permitted Purposes and promptly reported to Licensor at OpenScience@mgb.org.
+
+6. No Implied Rights.
+   
+(a)	Rights not expressly granted are reserved to Licensor.
+
+(b)	For the avoidance of doubt, Licensor may also offer the licensed Materials to others under separate terms or conditions, or stop distributing the Material at any time; however, doing so will not alter or terminate this Agreement to You.
+
+(c)	Patent Non-Assertion.
+	(i) Covenant. Subject to the terms of this Section 6(c), each party (including Licensor, You, and any Contributor under Section 4) covenants not to bring or assist in bringing any claim, suit, or other legal proceeding alleging patent infringement against any other party arising from that other party's Use of the Data or Materials as permitted under this Agreement, to the extent such infringement would necessarily result from the other party's Use of the Data or Materials in the form made available to it under this Agreement. This covenant does not extend to any modification, combination, or use of the Data or Materials outside the scope of the rights granted by this Agreement.
+	(ii) Termination. The covenant in Section 6(c)(i) automatically and immediately terminates, without notice, as to any party (the “Terminating Party”) that institutes, asserts, or knowingly and willingly assists another in instituting or asserting, any claim alleging that the Data, Materials, or any lawful Use thereof infringes a patent owned or controlled by the Terminating Party. Upon such termination, the covenant in Section 6(c)(i) shall be of no further force or effect as between the Terminating Party and any party against whom such claim was asserted, but shall remain in effect as to all other parties.
+	(iii) No License Granted. For the avoidance of doubt, this Section 6(c) is a covenant not to sue and does not constitute an express or implied license to any invention, patentable subject matter, or patent, of any kind or nature in any country or jurisdiction in the world. Nothing in this Section 6(c) shall be construed to grant, by implication, estoppel, or otherwise, any patent license broader than the covenant expressly set forth herein.
+	(iv) Scope. This Section 6(c) applies solely to patent claims that are necessarily infringed by the Data or Materials as delivered under this Agreement, and does not apply to any other product, service, method, or technology of any party, including any product, service, method, or technology used, developed, or offered by a party independently of, or in addition to, its Use of the Data or Materials.
+
+(d)	 Patient Data. The Materials may include Data, graphs, and / or Models, and if so, You are permitted to use and modify such Data, graphs, and Models according to the terms of this Agreement, provided that You may have obligations to comply with laws and policies concerning personal data or patient health information, and this Agreement does not excuse or limit any such obligations.
+
+7. Models.  This Section 7 applies to the extent the Data or Materials include Models.
+
+(a)	Derivative Models. A Derivative Model is a modification of the Data and Materials for all purposes of this Agreement, including Sections 3 and 4. Each Derivative Model You distribute must be accompanied by this Agreement, a statement that it is derived from the Model, the NOTICE file or model card of the Model, and a statement that the Model is not cleared for clinical use. Where a Derivative Model is distributed through Hugging Face or a similar model hub, the statement that it is derived from the Model must appear in the repository’s base-model metadata.
+
+(b)	Research Analysis. Section 5(b) does not restrict You from inspecting, analyzing, evaluating, probing, benchmarking, auditing, or modifying a Model, including its weights and parameters, for Permitted Purposes. Section 5(b) continues to apply to any Materials that Licensor provides only in obfuscated, encrypted, or compiled form, and Section 5(a) continues to apply to any technical protection measure.
+
+(c)   Output. Outputs that You generate by Using a Model for Permitted Purposes are not Data or Materials, and You may use, publish, and share them, including in scholarly publications and research datasets. You may not use Outputs to create a Derivative Model described in clause (ii) of that definition except for Permitted Purposes and under the terms of this Agreement. Use of Outputs remains subject to applicable law and to any Upstream Data Terms. Outputs generated through Clinical Use not permitted by Section 7(g) are not covered by this Section 7(c).
+
+(d) Hosted Services. Operating a Hosted Service is a distribution of the Model or Derivative Model under this Agreement. 
+	
+(i)	 You may operate a Hosted Service only for Permitted Purposes and only if: (A) no fee, charge, subscription, or other consideration of any kind, including cost recovery, is received from users or any third party for access or use; (B) the Hosted Service displays to users, at or before first use, the Model's name, an attribution to Licensor as its source, a link to this Agreement, and a statement that the service is for non-commercial research use only, and that it is not cleared for clinical use; (C) You give Licensor written notice of the Hosted Service, including its URL and operator, at OpenScience@mgb.org before it becomes publicly available; (D) users of the Hosted Service are bound by terms no less protective of Licensor than this Agreement, including Section 7(c), and those terms expressly disclaim all warranties and exclude all liability on behalf of Licensor to the extent permitted by applicable law and include the notices required by Sections 6(d) and 7(g); and (E) if the Hosted Service runs a Derivative Model, You have complied with Section 4 for that Derivative Model.
+
+(ii)	Operating a Hosted Service for any Commercial Purpose, or otherwise than as permitted in Section 7(d)(i), requires Licensor's prior written authorization under a separate agreement.
+
+(iii)	Licensor may require You to suspend a Hosted Service on thirty (30) days' written notice if Licensor reasonably determines that the service does not meet Section 7(d)(i), creates a risk to patient privacy, or conflicts with Upstream Data Terms. Suspension does not otherwise terminate Your rights under this Agreement.
+
+(e)	Upstream Data Terms. Models may have been trained on third-party datasets. Your Use of a Model, Derivative Model, Outputs, or Hosted Service is subject to any Upstream Data Terms that apply to downstream users, and You must comply with them. Where Upstream Data Terms are more restrictive than this Agreement, the more restrictive terms govern Your Use. 
+
+(f)	Commercial Licensing.  Requests for commercial licenses or Hosted Services outside Section 7(d)(i) should be sent to OpenScience@mgb.org, which will route them to the appropriate MGB Innovation licensing manager.
+
+(g)	Clinical Use. Clinical Use is not a Permitted Purpose, and You may not engage in or enable it, except: (i) as part of human-subjects research conducted under a protocol approved by an institutional review board or equivalent ethics body, in which Outputs are not the sole basis for any decision about a participant’s care and a qualified, licensed clinician reviews each Output before it is used; or (ii) under a separate written agreement with Licensor. The Models have not been cleared, approved, or otherwise authorized by the U.S. Food and Drug Administration or any other regulatory authority, and Licensor makes no determination that any Model is suitable for Clinical Use.
+
+(h)	Safety Reporting. You will notify Licensor at OpenScience@mgb.org within thirty (30) days after You become aware of any serious adverse event, or any Output error that contributed to a reportable safety event, that a protocol under Section 7(g)(i) attributes to a Model.
+
+8. Disclaimer of Warranties. To the maximum extent permitted by applicable law, and except as Licensor agrees otherwise in a separate written agreement, the Data and Materials licensed to You under this Agreement is provided by Licensor on an “AS IS” BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied, including, without limitation, any warranties or conditions of TITLE, NON-INFRINGEMENT, MERCHANTABILITY, or FITNESS FOR A PARTICULAR PURPOSE, or that any Model, Derivative Model, or Output is accurate, safe, or effective for Clinical Use. Licensor makes no warranty or representation (i) regarding the validity or scope of any of the Materials or licensed intellectual property, and (ii) that the exploitation of the Data and Materials or licensed intellectual property will not infringe any patents or other intellectual property rights of Licensor or of any third party. Determining whether it is appropriate to Use or redistribute the Data and Materials rests with You, and You assume any risks associated with Your exercise of permissions under this Agreement.
+
+9. No Trademark or Name License. This Agreement does not grant permission to Use the trade names, trademarks, service marks, or product names of Licensor, except as required for reasonable and customary Use in describing the origin of the Data and Materials and reproducing the content of any NOTICE file. Except as provided in the preceding sentence, You shall not Use any mark or name of Licensor, or anything confusingly similar thereto or to any Internet website or Universal Resource Locator of Licensor, nor any name of any trustee, director, officer, staff member, employee, student or agent of Licensor, or any adaptation thereof in any advertising, promotional or sales literature, publicity or in any document employed to obtain funds or financing without the prior express written approval, in each instance, of Licensor and of any individual whose name is to be Used or mentioned.
+
+10. Limitation of Liability. TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, AND EXCEPT AS LICENSOR AGREES OTHERWISE IN A SEPARATE WRITTEN AGREEMENT, IN NO EVENT AND UNDER NO LEGAL THEORY, WHETHER IN TORT (INCLUDING NEGLIGENCE), STRICT LIABILITY, PRODUCT LIABILITY, CONTRACT, OR OTHERWISE, SHALL LICENSOR OR ANY OF ITS TRUSTEES, DIRECTORS, OFFICERS, MEDICAL OR PROFESSIONAL STAFF, EMPLOYEES, STUDENTS, VOLUNTEERS, OR AGENTS BE LIABLE TO YOU OR TO ANY PERSON CLAIMING BY, THROUGH, OR ON BEHALF OF YOU FOR ANY DIRECT, INDIRECT, SPECIAL, INCIDENTAL, OR CONSEQUENTIAL DAMAGES ARISING OUT OF THIS AGREEMENT OR THE USE OR INABILITY TO USE THE DATA, MATERIALS, MODELS, DERIVATIVE MODELS, OR OUTPUTS, INCLUDING ANY CLINICAL USE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. Nothing in this Section limits Your liability to Licensor, including under Sections 3 and 12.
+
+11. Interpretation. The section and other headings of this Agreement are for convenience of reference only and shall not be definitive of the interpretation of this Agreement. Whenever the context reasonably permits, the singular shall include the plural, the plural shall include the singular, and the whole shall include any part thereof. Any waiver under this Agreement must be in writing and any waiver of one event shall not be construed as a waiver of subsequent events. If any provision of this Agreement is invalid or unenforceable under applicable law, such provision shall be limited, narrowed, construed and altered as necessary to render it valid, but only to the extent necessary to achieve such validity.  If necessary, the invalid provision shall be eliminated from this Agreement. The remaining provisions shall remain in full force and effect.
+
+12. Indemnification. To the extent permitted by the law applicable to You, You will indemnify, defend, and hold harmless Licensor and its trustees, directors, officers, medical and professional staff, employees, students, volunteers, and agents from third-party claims, including claims by or on behalf of patients, to the extent arising from (i) any Use outside the Permitted Purposes, including any Clinical Use not permitted by Section 7(g), or (ii) any Hosted Service You operate in breach of Section 7(d). Licensor may participate in the defense with counsel of its choice at its own expense, and You may not settle any claim in a way that admits fault by, or imposes obligations on, Licensor without its written consent.
+
+13. Termination. (a) Your rights under this Agreement terminate immediately, without notice, if You Use or distribute the Data or Materials for any Commercial Purpose or engage in Clinical Use not permitted by Section 7(g). (b) For any other breach, Licensor may give You written notice, and Your rights terminate if You do not cure the breach within thirty (30) days. (c) Termination applies to the Data, Materials, or Model to which the breach relates, unless the breach relates to this Agreement as a whole. (d) Upon termination You must stop all Use, except that You may continue to use a Model for no more than ninety (90) days, solely to the extent necessary to complete care already under way or to move research participants safely to other care. (e) Sections 4(a), 4(b), 8, 10, 11, 12, 13, and 14 survive termination.
+
+14. Allocation of Responsibility. Responsibility for the acts and omissions of each person or entity that exercises rights under this Agreement, including Licensor, in Using, modifying, deploying, and distributing the Data and Materials, Models, Derivative Models, and Outputs, including any Clinical Use, rests with that person or entity. Licensor assumes no responsibility for any Use by any other person. This Section describes how responsibility is allocated and does not limit Your obligations under Section 12.
